@@ -166,7 +166,7 @@ python -m scripts.import_priority "ruta\Priorizacion Tiendas.xlsx"
 | `agrupar_por_shgroup` | `NO` | todas las lineas de un despacho a la misma tienda |
 | `fallback_linea_si_grupo_falla` | `SI` | si nadie cubre el grupo, resolver linea por linea |
 | `incluir_stock_bodega_central` | `SI` | en las bodegas centrales suma `stock_bodega` |
-| `codigos_bodega_central` | `320` | que bodegas cuentan como centrales, separadas por coma |
+| `codigos_bodega_central` | `320,380` | que bodegas cuentan como centrales, separadas por coma |
 | `formula_bodega_central` | `solo_bodega` | `solo_bodega`, `sumar` o `restar_tiendas` en una bodega central |
 | `stock_seguridad_global` | `0` | unidades intocables en todas las tiendas |
 | `reserva_por_tienda` | `1` | unidades que la tienda deberia conservar tras ceder; `0` desactiva |
