@@ -118,7 +118,7 @@ DEFAULT_STOCK_TABLE = "forus-analitica-prod-datalake.bronze.stg_pe_central_stock
 # tienda fisica ese campo apunta a otro almacen y no se puede despachar desde
 # ahi. Se puede ampliar sin tocar codigo con el parametro
 # `codigos_bodega_central` de la hoja 'Parametros'.
-CENTRAL_WAREHOUSE_CODES = ("320",)
+CENTRAL_WAREHOUSE_CODES = ("320", "380")
 
 # Compatibilidad con configuraciones y scripts anteriores.
 CENTRAL_WAREHOUSE_CODE = CENTRAL_WAREHOUSE_CODES[0]
@@ -161,7 +161,7 @@ PARAM_HELP = {
     ),
     "codigos_bodega_central": (
         "Bodegas donde stock_bodega si es despachable, separadas por coma. "
-        "Por defecto solo la 320."
+        "Por defecto la 320 (Forus) y la 380 (Chilca)."
     ),
     "stock_seguridad_global": "Unidades que nunca se tocan en ninguna tienda.",
     "reserva_por_tienda": (

@@ -166,7 +166,7 @@ def test_bodega_central():
 
 @case("Bodega central: se puede declarar mas de una sin tocar codigo")
 def test_bodegas_centrales_configurables():
-    assert central_warehouse_codes() == {"320"}
+    assert central_warehouse_codes() == {"320", "380"}
     assert central_warehouse_codes("320, 400") == {"320", "400"}
     datos = archivo([{"sku": "A", "cod_tienda": "400", "stock_tiendas": 1, "stock_bodega": 9}])
     # Sin declararla, la 400 es una tienda fisica: solo cuenta su piso.
